@@ -1,0 +1,2484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Handtufted, Hand-Knotted & Hand-Loom Rugs Catalogue</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #2c2c2c;
+            line-height: 1.8;
+            background: #f9f7f4;
+        }
+
+        .catalogue {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 40px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Cover Page */
+        .cover-page {
+            background: linear-gradient(135deg, #1a1a1a 0%, #3d3d3d 100%);
+            color: white;
+            padding: 120px 60px;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .cover-page h1 {
+            font-size: 56px;
+            font-weight: 300;
+            letter-spacing: 4px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .cover-page .subtitle {
+            font-size: 18px;
+            font-weight: 300;
+            letter-spacing: 2px;
+            margin-bottom: 60px;
+            opacity: 0.85;
+        }
+
+        .cover-page .accent-line {
+            width: 80px;
+            height: 2px;
+            background: #d4af37;
+            margin: 30px auto 40px;
+        }
+
+        .cover-page .tagline {
+            font-size: 16px;
+            font-style: italic;
+            margin-top: 80px;
+            opacity: 0.8;
+            max-width: 600px;
+        }
+
+        /* Page Break */
+        .page-break {
+            page-break-after: always;
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Section Divider */
+        .section-divider {
+            background: linear-gradient(to right, transparent, #d4af37, transparent);
+            padding: 80px 60px;
+            text-align: center;
+            min-height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .section-divider h2 {
+            font-size: 48px;
+            font-weight: 300;
+            letter-spacing: 3px;
+            color: #1a1a1a;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+        }
+
+        .section-divider p {
+            font-size: 14px;
+            color: #666;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 40px;
+        }
+
+        /* Product Grid Section */
+        .products-section {
+            padding: 60px;
+        }
+
+        .products-section h2 {
+            font-size: 32px;
+            font-weight: 300;
+            letter-spacing: 2px;
+            margin-bottom: 50px;
+            text-align: center;
+            text-transform: uppercase;
+            color: #1a1a1a;
+            border-bottom: 2px solid #d4af37;
+            padding-bottom: 20px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 60px;
+            margin-bottom: 40px;
+        }
+
+        .product-card {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+            page-break-inside: avoid;
+            border-bottom: 1px solid #e8e8e8;
+            padding-bottom: 40px;
+        }
+
+        .product-card:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .product-card.alternate {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .product-card.alternate .product-image {
+            order: 2;
+        }
+
+        .product-card.alternate .product-info {
+            order: 1;
+        }
+
+        .product-image {
+            width: 100%;
+            height: 350px;
+            background: #f5f5f5;
+            border-radius: 8px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .product-placeholder {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #f0e6d2 0%, #e8dcc8 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            font-size: 14px;
+        }
+
+        .product-info h3 {
+            font-size: 28px;
+            font-weight: 300;
+            letter-spacing: 1px;
+            color: #1a1a1a;
+            margin-bottom: 15px;
+            text-transform: capitalize;
+        }
+
+        .product-info .category {
+            font-size: 12px;
+            color: #d4af37;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .product-info .description {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 25px;
+            line-height: 1.8;
+            font-style: italic;
+        }
+
+        .features {
+            margin-bottom: 25px;
+        }
+
+        .features h4 {
+            font-size: 12px;
+            color: #1a1a1a;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        .features ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .features li {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .features li:before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #d4af37;
+            font-weight: bold;
+        }
+
+        .specifications {
+            background: #f9f7f4;
+            padding: 20px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        .specifications h4 {
+            font-size: 12px;
+            color: #1a1a1a;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .spec-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .spec-item {
+            font-size: 13px;
+        }
+
+        .spec-item label {
+            color: #999;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 11px;
+            font-weight: 600;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .spec-item value {
+            color: #1a1a1a;
+            font-size: 14px;
+            display: block;
+        }
+
+        .pricing {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #e0e0e0;
+            padding-top: 20px;
+        }
+
+        .price-label {
+            font-size: 12px;
+            color: #999;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        .price {
+            font-size: 32px;
+            font-weight: 300;
+            color: #d4af37;
+            letter-spacing: 1px;
+        }
+
+        /* Footer Section */
+        .footer-section {
+            background: #1a1a1a;
+            color: white;
+            padding: 60px;
+            text-align: center;
+            min-height: 50vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .footer-section h3 {
+            font-size: 32px;
+            font-weight: 300;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+
+        .footer-section p {
+            font-size: 14px;
+            color: #ccc;
+            margin-bottom: 20px;
+            line-height: 1.8;
+            max-width: 600px;
+        }
+
+        .footer-line {
+            width: 60px;
+            height: 2px;
+            background: #d4af37;
+            margin: 30px auto;
+        }
+
+        /* Print Styles */
+        @media print {
+            body {
+                background: white;
+            }
+            .catalogue {
+                box-shadow: none;
+            }
+            .page-break {
+                page-break-after: always;
+            }
+        }
+
+        /* Screen Optimization */
+        @media (max-width: 1024px) {
+            .product-card {
+                grid-template-columns: 1fr;
+            }
+            .product-card.alternate {
+                grid-template-columns: 1fr;
+            }
+            .product-card.alternate .product-image {
+                order: 0;
+            }
+            .product-card.alternate .product-info {
+                order: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="catalogue">
+        <!-- Cover Page -->
+        <section class="cover-page">
+            <h1>Encore Rugs</h1>
+            <div class="accent-line"></div>
+            <p class="subtitle">Premium Collection of Handcrafted Luxury Rugs</p>
+            <p class="tagline">Handtufted • Hand-Knotted • Hand-Loom<br>Crafted by Master Artisans</p>
+        </section>
+
+        <!-- Section 1: Handtufted Rugs -->
+        <section class="page-break">
+            <section class="section-divider">
+                <p>Our Collection</p>
+                <h2>Handtufted Rugs</h2>
+                <p>Precision Crafted Excellence</p>
+            </section>
+        </section>
+
+        <section class="products-section">
+            <h2>Handtufted Collection</h2>
+            
+            <!-- Product 1 -->
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/8ed58dfa-e370-4267-809e-42e5b4d1fa20" alt="Sapphire Geometry Rug">
+                    </div>
+                    <div class="product-info">
+                        <div class="category">Handtufted</div>
+                        <h3>Sapphire Geometry</h3>
+                        <p class="description">A contemporary geometric masterpiece that brings sophistication to any space. This exquisite piece combines modern design sensibilities with timeless craftsmanship.</p>
+                        
+                        <div class="features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>100% Pure New Zealand Wool</li>
+                                <li>Hand-tufted with precision craftsmanship</li>
+                                <li>Geometric tribal pattern design</li>
+                                <li>Stain-resistant and durable</li>
+                                <li>Contemporary color palette</li>
+                            </ul>
+                        </div>
+
+                        <div class="specifications">
+                            <h4>Specifications</h4>
+                            <div class="spec-grid">
+                                <div class="spec-item">
+                                    <label>Dimensions</label>
+                                    <value>8&#39; x 10&#39;</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Material</label>
+                                    <value>New Zealand Wool</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Pile Height</label>
+                                    <value>0.75 inches</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Weave Type</label>
+                                    <value>Hand-tufted</value>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                       </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-grid">
+                <div class="product-card alternate">
+                    <div class="product-image">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/e5108e7e-b712-4d9f-86c2-a3cbe461fa16" alt="Crimson Abstract Rug">
+                    </div>
+                    <div class="product-info">
+                        <div class="category">Handtufted</div>
+                        <h3>Crimson Abstract</h3>
+                        <p class="description">Bold and artistic, this abstract pattern rug creates an artistic focal point in your interior. Each tufted detail is carefully crafted to perfection.</p>
+                        
+                        <div class="features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>Premium Merino Wool Blend</li>
+                                <li>Abstract artistic pattern</li>
+                                <li>Rich jewel tones</li>
+                                <li>Professional grade durability</li>
+                                <li>Easy to maintain and clean</li>
+                            </ul>
+                        </div>
+
+                        <div class="specifications">
+                            <h4>Specifications</h4>
+                            <div class="spec-grid">
+                                <div class="spec-item">
+                                    <label>Dimensions</label>
+                                    <value>6&#39; x 9&#39;</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Material</label>
+                                    <value>Merino Wool Blend</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Pile Height</label>
+                                    <value>0.80 inches</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Weave Type</label>
+                                    <value>Hand-tufted</value>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 - New -->
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/ChatGPT%20Image%20Nov%2029,%202025,%2001_10_49%20PM.png?raw=true" alt="Ocean Wave Texture Rug">
+                    </div>
+                    <div class="product-info">
+                        <div class="category">Handtufted</div>
+                        <h3>Ocean Wave Texture</h3>
+                        <p class="description">Inspired by flowing water patterns, this contemporary handtufted rug features sophisticated wave textures that create visual depth and movement in any room.</p>
+                        
+                        <div class="features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>Premium Wool & Silk Blend</li>
+                                <li>Hand-tufted wave texture pattern</li>
+                                <li>Neutral contemporary color tones</li>
+                                <li>Luxurious soft touch finish</li>
+                                <li>Perfect for modern minimalist spaces</li>
+                            </ul>
+                        </div>
+
+                        <div class="specifications">
+                            <h4>Specifications</h4>
+                            <div class="spec-grid">
+                                <div class="spec-item">
+                                    <label>Dimensions</label>
+                                    <value>5&#39; x 8&#39;</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Material</label>
+                                    <value>Wool & Silk Blend</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Pile Height</label>
+                                    <value>0.85 inches</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Weave Type</label>
+                                    <value>Hand-tufted</value>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 - New -->
+            <div class="product-grid">
+                <div class="product-card alternate">
+                    <div class="product-image">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/ab5ef56e-3cf1-4468-9d4a-1304c8f4014f" alt="Neutral Elegance Rug">
+                    </div>
+                    <div class="product-info">
+                        <div class="category">Handtufted</div>
+                        <h3>Neutral Elegance</h3>
+                        <p class="description">A sophisticated blend of neutral tones creates a versatile foundation for any interior design. This handtufted masterpiece complements both traditional and modern décor.</p>
+                        
+                        <div class="features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>100% Premium New Zealand Wool</li>
+                                <li>Hand-tufted color block design</li>
+                                <li>Soft neutral palette with subtle accents</li>
+                                <li>Exceptional durability and longevity</li>
+                                <li>Versatile for any interior style</li>
+                            </ul>
+                        </div>
+
+                        <div class="specifications">
+                            <h4>Specifications</h4>
+                            <div class="spec-grid">
+                                <div class="spec-item">
+                                    <label>Dimensions</label>
+                                    <value>7&#39; x 10&#39;</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Material</label>
+                                    <value>New Zealand Wool</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Pile Height</label>
+                                    <value>0.80 inches</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Weave Type</label>
+                                    <value>Hand-tufted</value>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+<!-- Product X - New (Handtufted) -->
+<div class="product-grid">
+  <div class="product-card">
+    <div class="product-image"style="height:auto; max-height:none; overflow:visible;">
+      <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/ChatGPT%20Image%20Nov%2030,%202025,%2012_50_24%20AM.png?raw=true" alt="Desert Brush Rug"style="width:100%; height:auto; object-fit:contain; display:block; margin:0 auto;">
+    </div>
+    <div class="product-info">
+      <div class="category">Handtufted</div>
+      <h3>Desert Brush</h3>
+      <p class="description">
+        A softly distressed handtufted rug in layered sand, taupe and charcoal tones, bringing quiet sophistication to modern neutral interiors.
+      </p>
+
+      <div class="features">
+        <h4>Key Features</h4>
+        <ul>
+          <li>Wool & Viscose blend for sheen and softness</li>
+          <li>Hand-tufted abstract painterly pattern</li>
+          <li>Warm desert-inspired neutral palette</li>
+          <li>Ideal for living rooms and lounges</li>
+          <li>Dense, comfortable pile underfoot</li>
+        </ul>
+      </div>
+
+      <div class="specifications">
+        <h4>Specifications</h4>
+        <div class="spec-grid">
+          <div class="spec-item">
+            <label>Dimensions</label>
+            <value>8' x 10'</value>
+          </div>
+          <div class="spec-item">
+            <label>Material</label>
+            <value>Wool & Viscose Blend</value>
+          </div>
+          <div class="spec-item">
+            <label>Pile Height</label>
+            <value>0.75 inches</value>
+          </div>
+          <div class="spec-item">
+            <label>Weave Type</label>
+            <value>Hand-tufted</value>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+            <!-- Product 6 - New -->
+            <div class="product-grid">
+                <div class="product-card alternate">
+                    <div class="product-image">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/7084c0a3-8944-4a9a-83f1-01cbe9311a33" alt="Contemporary Geometric Luxury Rug">
+                    </div>
+                    <div class="product-info">
+                        <div class="category">Handtufted</div>
+                        <h3>Contemporary Geometric Luxury</h3>
+                        <p class="description">Bold geometric patterns meet refined craftsmanship in this handtufted masterpiece. Perfect for statement-making interiors that celebrate modern art and design.</p>
+                        
+                        <div class="features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>100% Premium Wool Blend</li>
+                                <li>Hand-tufted geometric excellence</li>
+                                <li>Vibrant contemporary color story</li>
+                                <li>High-traffic area suitable</li>
+                                <li>Professional cleaning recommended</li>
+                            </ul>
+                        </div>
+
+                        <div class="specifications">
+                            <h4>Specifications</h4>
+                            <div class="spec-grid">
+                                <div class="spec-item">
+                                    <label>Dimensions</label>
+                                    <value>6&#39; x 9&#39;</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Material</label>
+                                    <value>Premium Wool Blend</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Pile Height</label>
+                                    <value>0.75 inches</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Weave Type</label>
+                                    <value>Hand-tufted</value>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 7 - New -->
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/generated-image%20(1)%20-%20Copy.png?raw=true" alt="Sculptural Texture Rug">
+                    </div>
+                    <div class="product-info">
+                        <div class="category">Handtufted</div>
+                        <h3>Sculptural Texture</h3>
+                        <p class="description">Three-dimensional tufted patterns create stunning visual and tactile depth. This artistic piece transforms any space into a gallery-worthy interior showcase.</p>
+                        
+                        <div class="features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>Wool & Natural Fiber Blend</li>
+                                <li>Hand-tufted sculptural design</li>
+                                <li>Multi-layered dimensional texture</li>
+                                <li>Artistic interior statement piece</li>
+                                <li>Premium artisan handcrafted</li>
+                            </ul>
+                        </div>
+
+                        <div class="specifications">
+                            <h4>Specifications</h4>
+                            <div class="spec-grid">
+                                <div class="spec-item">
+                                    <label>Dimensions</label>
+                                    <value>5&#39; x 8&#39;</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Material</label>
+                                    <value>100% Wool</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Pile Height</label>
+                                    <value>1.0 inches</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Weave Type</label>
+                                    <value>Hand-tufted</value>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        
+            <!-- Product 9 - New -->
+            <div class="product-grid">
+                <div class="product-card alternate">
+                    <div class="product-image">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/da623c30-37cc-4181-95d2-77ca91c4e9d1" alt="Ethereal Color Fusion Rug">
+                    </div>
+                    <div class="product-info">
+                        <div class="category">Handtufted</div>
+                        <h3>Ethereal Color Fusion</h3>
+                        <p class="description">Delicate color blending creates a sophisticated harmony in this handtufted creation. The seamless transitions between hues showcase master artisan skill and refined taste.</p>
+                        
+                        <div class="features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>Premium Wool Blend Excellence</li>
+                                <li>Hand-tufted color fusion technique</li>
+                                <li>Sophisticated subtle gradations</li>
+                                <li>Refined contemporary aesthetics</li>
+                                <li>Collector&#39;s quality craftsmanship</li>
+                            </ul>
+                        </div>
+
+                        <div class="specifications">
+                            <h4>Specifications</h4>
+                            <div class="spec-grid">
+                                <div class="spec-item">
+                                    <label>Dimensions</label>
+                                    <value>6&#39; x 9&#39;</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Material</label>
+                                    <value>Premium Wool Blend</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Pile Height</label>
+                                    <value>0.85 inches</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Weave Type</label>
+                                    <value>Hand-tufted</value>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 10 - New -->
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/b5cc3b1c-a050-40de-9c1b-0997ebefd783" alt="Golden Artistic Pattern Rug">
+                    </div>
+                    <div class="product-info">
+                        <div class="category">Handtufted</div>
+                        <h3>Golden Artistic Pattern</h3>
+                        <p class="description">A stunning combination of golden tones and artistic patterns creates an unforgettable focal point. This handtufted treasure echoes timeless elegance with contemporary flair.</p>
+                        
+                        <div class="features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>Wool & Silk Luxury Blend</li>
+                                <li>Hand-tufted artistic excellence</li>
+                                <li>Rich golden and warm tones</li>
+                                <li>Museum-caliber design quality</li>
+                                <li>Statement-making luxury piece</li>
+                            </ul>
+                        </div>
+
+                        <div class="specifications">
+                            <h4>Specifications</h4>
+                            <div class="spec-grid">
+                                <div class="spec-item">
+                                    <label>Dimensions</label>
+                                    <value>7&#39; x 10&#39;</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Material</label>
+                                    <value>Wool & Silk Blend</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Pile Height</label>
+                                    <value>0.90 inches</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Weave Type</label>
+                                    <value>Hand-tufted</value>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 11 - New -->
+            <div class="product-grid">
+                <div class="product-card alternate">
+                    <div class="product-image">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/38e99b21-99f0-4795-8515-2d0d9d28a6c0" alt="Harmonious Blend Rug">
+                    </div>
+                    <div class="product-info">
+                        <div class="category">Handtufted</div>
+                        <h3>Harmonious Blend</h3>
+                        <p class="description">A beautiful balance of colors and textures creates visual and tactile harmony. This handtufted piece adapts effortlessly to diverse interior design schemes.</p>
+                        
+                        <div class="features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>Premium Wool Blend Construction</li>
+                                <li>Hand-tufted balanced design</li>
+                                <li>Harmonious color coordination</li>
+                                <li>Versatile style compatibility</li>
+                                <li>Enduring quality assurance</li>
+                            </ul>
+                        </div>
+
+                        <div class="specifications">
+                            <h4>Specifications</h4>
+                            <div class="spec-grid">
+                                <div class="spec-item">
+                                    <label>Dimensions</label>
+                                    <value>5&#39; x 8&#39;</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Material</label>
+                                    <value>Premium Wool Blend</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Pile Height</label>
+                                    <value>0.75 inches</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Weave Type</label>
+                                    <value>Hand-tufted</value>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 12 - New (Handtufted) -->
+<div class="product-grid">
+    <div class="product-card">
+      <div class="product-image">
+        <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/ChatGPT%20Image%20Nov%2029,%202025,%2012_17_20%20PM.png?raw=true" alt="Golden Spiral Rug">
+      </div>
+      <div class="product-info">
+        <div class="category">Handtufted</div>
+        <h3>Golden Spiral</h3>
+        <p class="description">
+          A contemporary handtufted rug featuring dynamic golden spiral accents over a textured grey ground, designed to anchor sophisticated urban interiors.
+        </p>
+  
+        <div class="features">
+          <h4>Key Features</h4>
+          <ul>
+            <li>Premium wool blend construction</li>
+            <li>Hand-tufted abstract spiral motif</li>
+            <li>Warm gold accents on cool grey base</li>
+            <li>Ideal for formal living and lounge spaces</li>
+            <li>Durable, medium-height pile for daily use</li>
+          </ul>
+        </div>
+  
+        <div class="specifications">
+          <h4>Specifications</h4>
+          <div class="spec-grid">
+            <div class="spec-item">
+              <label>Dimensions</label>
+              <value>9' x 12'</value>
+            </div>
+            <div class="spec-item">
+              <label>Material</label>
+              <value>Wool Blend</value>
+            </div>
+            <div class="spec-item">
+              <label>Pile Height</label>
+              <value>0.75 inches</value>
+            </div>
+            <div class="spec-item">
+              <label>Weave Type</label>
+              <value>Hand-tufted</value>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+            <!-- Product 13 - New -->
+            <div class="product-grid">
+                <div class="product-card alternate">
+                    <div class="product-image">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/329f95a9-99b6-4a69-aaef-295990b40c8d" alt="Regal Opulence Rug">
+                    </div>
+                    <div class="product-info">
+                        <div class="category">Handtufted</div>
+                        <h3>Regal Opulence</h3>
+                        <p class="description">A statement of grandeur and sophistication, this handtufted masterpiece channels palatial elegance. Perfect for spaces that demand refined luxury and commanding presence.</p>
+                        
+                        <div class="features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>Premium Wool & Silk Luxury</li>
+                                <li>Hand-tufted regal patterns</li>
+                                <li>Rich traditional color palette</li>
+                                <li>Ornate craftsmanship details</li>
+                                <li>Heritage luxury aesthetic</li>
+                            </ul>
+                        </div>
+
+                        <div class="specifications">
+                            <h4>Specifications</h4>
+                            <div class="spec-grid">
+                                <div class="spec-item">
+                                    <label>Dimensions</label>
+                                    <value>9&#39; x 12&#39;</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Material</label>
+                                    <value>Wool & Silk Blend</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Pile Height</label>
+                                    <value>1.0 inches</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Weave Type</label>
+                                    <value>Hand-tufted</value>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 14 - New -->
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/80d63e3b-65c1-4f80-ae99-1952e946ad9f" alt="Modern Artistry Rug">
+                    </div>
+                    <div class="product-info">
+                        <div class="category">Handtufted</div>
+                        <h3>Modern Artistry</h3>
+                        <p class="description">Contemporary geometric forms meet artisanal handcraftsmanship in this stunning piece. An artistic focal point that transforms any room into a gallery-quality space.</p>
+                        
+                        <div class="features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>Premium Merino Wool Blend</li>
+                                <li>Hand-tufted modern geometry</li>
+                                <li>Vibrant contemporary palette</li>
+                                <li>Artistic statement design</li>
+                                <li>Gallery-quality finish</li>
+                            </ul>
+                        </div>
+
+                        <div class="specifications">
+                            <h4>Specifications</h4>
+                            <div class="spec-grid">
+                                <div class="spec-item">
+                                    <label>Dimensions</label>
+                                    <value>6&#39; x 9&#39;</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Material</label>
+                                    <value>Merino Wool Blend</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Pile Height</label>
+                                    <value>0.85 inches</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Weave Type</label>
+                                    <value>Hand-tufted</value>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 15 - New -->
+            <div class="product-grid">
+                <div class="product-card alternate">
+                    <div class="product-image">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/db2cc90a-ab4f-4031-895c-932b41c4997a" alt="Celestial Dreams Rug">
+                    </div>
+                    <div class="product-info">
+                        <div class="category">Handtufted</div>
+                        <h3>Celestial Dreams</h3>
+                        <p class="description">Inspired by cosmic wonders, this handtufted creation features layered tones and abstract celestial motifs. A poetic expression of artisanal mastery and creative vision.</p>
+                        
+                        <div class="features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>Premium Wool Blend Excellence</li>
+                                <li>Hand-tufted celestial design</li>
+                                <li>Layered sophisticated tones</li>
+                                <li>Artistic abstract patterns</li>
+                                <li>Poetic luxury aesthetic</li>
+                            </ul>
+                        </div>
+
+                        <div class="specifications">
+                            <h4>Specifications</h4>
+                            <div class="spec-grid">
+                                <div class="spec-item">
+                                    <label>Dimensions</label>
+                                    <value>5&#39; x 8&#39;</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Material</label>
+                                    <value>Premium Wool Blend</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Pile Height</label>
+                                    <value>0.80 inches</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Weave Type</label>
+                                    <value>Hand-tufted</value>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 16 - New -->
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/3d9033fe-70b5-4e32-b272-34a562465ccb" alt="Contemporary Minimalist Rug">
+                    </div>
+                    <div class="product-info">
+                        <div class="category">Handtufted</div>
+                        <h3>Contemporary Minimalist</h3>
+                        <p class="description">Clean lines and understated elegance define this modern handtufted creation. A sophisticated foundation for contemporary interiors with refined minimalist sensibilities.</p>
+                        
+                        <div class="features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>100% Pure New Zealand Wool</li>
+                                <li>Hand-tufted minimalist design</li>
+                                <li>Neutral sophisticated palette</li>
+                                <li>Clean line aesthetic</li>
+                                <li>Versatile modern foundation</li>
+                            </ul>
+                        </div>
+
+                        <div class="specifications">
+                            <h4>Specifications</h4>
+                            <div class="spec-grid">
+                                <div class="spec-item">
+                                    <label>Dimensions</label>
+                                    <value>7&#39; x 10&#39;</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Material</label>
+                                    <value>New Zealand Wool</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Pile Height</label>
+                                    <value>0.75 inches</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Weave Type</label>
+                                    <value>Hand-tufted</value>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 17 - New -->
+            <div class="product-grid">
+                <div class="product-card alternate">
+                    <div class="product-image">
+                        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/b3e76a5a-ef6f-444f-afc9-1ee100a81858" alt="Celestial Harmony Rug">
+                    </div>
+                    <div class="product-info">
+                        <div class="category">Handtufted</div>
+                        <h3>Celestial Harmony</h3>
+                        <p class="description">Layers of warm tones and artistic wave patterns create a harmonious composition. This handtufted masterpiece brings warmth and sophistication to any luxury interior.</p>
+                        
+                        <div class="features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>Premium Wool & Jute Blend</li>
+                                <li>Hand-tufted wave patterns</li>
+                                <li>Warm earthtone palette</li>
+                                <li>Artistic harmonic design</li>
+                                <li>Premium finish quality</li>
+                            </ul>
+                        </div>
+
+                        <div class="specifications">
+                            <h4>Specifications</h4>
+                            <div class="spec-grid">
+                                <div class="spec-item">
+                                    <label>Dimensions</label>
+                                    <value>8&#39; x 10&#39;</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Material</label>
+                                    <value>Wool & Jute Blend</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Pile Height</label>
+                                    <value>0.90 inches</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Weave Type</label>
+                                    <value>Hand-tufted</value>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 18 - New -->
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/generated-image%20(61)%20-%20Copy.png?raw=true" alt="Parisian Pathways Rug">
+                    </div>
+                    <div class="product-info">
+                        <div class="category">Handtufted</div>
+                        <h3>Parisian Pathways</h3>
+                        <p class="description">A contemporary handtufted rug with soft geometric pathways in calming neutrals, designed to complement refined, light‑filled interiors.</p>
+            
+                        <div class="features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>100% premium wool construction</li>
+                                <li>Hand‑tufted geometric line pattern</li>
+                                <li>Soft ivory base with subtle sage and stone accents</li>
+                                <li>Perfect for formal living and lounge spaces</li>
+                                <li>Luxurious, dense medium pile</li>
+                            </ul>
+                        </div>
+            
+                        <div class="specifications">
+                            <h4>Specifications</h4>
+                            <div class="spec-grid">
+                                <div class="spec-item">
+                                    <label>Dimensions</label>
+                                    <value>8' x 10'</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Material</label>
+                                    <value>100% Wool</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Pile Height</label>
+                                    <value>0.75 inches</value>
+                                </div>
+                                <div class="spec-item">
+                                    <label>Weave Type</label>
+                                    <value>Hand-tufted</value>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 19 - New -->
+             <div class="product-grid">
+                <div class="product-card alternate">
+                    <div class="product-image">
+                      <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/generated-image%20(66)%20-%20Copy.png?raw=true" alt="Regal Manor Rug">
+                    </div>
+                    <div class="product-info">
+                      <div class="category">Handtufted</div>
+                      <h3>Regal Manor Rug</h3>
+                      <p class="description">
+                        A classic handtufted rug with intricate traditional motifs and a warm, inviting palette, perfect for formal living rooms and heritage-inspired interiors.
+                      </p>
+                
+                      <div class="features">
+                        <h4>Key Features</h4>
+                        <ul>
+                          <li>Premium wool construction with rich handle</li>
+                          <li>Hand-tufted traditional medallion and border</li>
+                          <li>Warm terracotta, sage, cream and charcoal tones</li>
+                          <li>Coordinates beautifully with classic furniture</li>
+                          <li>Durable construction for high-use spaces</li>
+                        </ul>
+                      </div>
+                
+                      <div class="specifications">
+                        <h4>Specifications</h4>
+                        <div class="spec-grid">
+                          <div class="spec-item">
+                            <label>Dimensions</label>
+                            <value>8' x 10'</value>
+                          </div>
+                          <div class="spec-item">
+                            <label>Material</label>
+                            <value>100% Wool</value>
+                          </div>
+                          <div class="spec-item">
+                            <label>Pile Height</label>
+                            <value>0.80 inches</value>
+                          </div>
+                          <div class="spec-item">
+                            <label>Weave Type</label>
+                            <value>Hand-tufted</value>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              
+                <!-- Product X - New (Handtufted) -->
+<div class="product-grid">
+    <div class="product-card">
+      <div class="product-image">
+        <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/generated-image%20(62)%20-%20Copy.png?raw=true" alt="Urban Mist Rug">
+      </div>
+      <div class="product-info">
+        <div class="category">Handtufted</div>
+        <h3>Urban Mist</h3>
+        <p class="description">
+          A modern handtufted rug with an abstract misted pattern in layered greys and warm metallic highlights, perfect for sophisticated contemporary spaces.
+        </p>
+  
+        <div class="features">
+          <h4>Key Features</h4>
+          <ul>
+            <li>Premium wool and viscose blend construction</li>
+            <li>Hand-tufted abstract texture design</li>
+            <li>Versatile grey palette with subtle gold accents</li>
+            <li>Ideal for living rooms and open-plan interiors</li>
+            <li>Soft, dense pile for everyday comfort</li>
+          </ul>
+        </div>
+  
+        <div class="specifications">
+          <h4>Specifications</h4>
+          <div class="spec-grid">
+            <div class="spec-item">
+              <label>Dimensions</label>
+              <value>8' x 10'</value>
+            </div>
+            <div class="spec-item">
+              <label>Material</label>
+              <value>Wool & Viscose Blend</value>
+            </div>
+            <div class="spec-item">
+              <label>Pile Height</label>
+              <value>0.75 inches</value>
+            </div>
+            <div class="spec-item">
+              <label>Weave Type</label>
+              <value>Hand-tufted</value>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+             <!-- Product X - New (Handtufted) -->
+<div class="product-grid">
+    <div class="product-card alternate">
+      <div class="product-image">
+        <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/generated-image%20(65)%20-%20Copy.png?raw=true" alt="Sand Dune Serenity Rug">
+      </div>
+      <div class="product-info">
+        <div class="category">Handtufted</div>
+        <h3>Sand Dune Serenity</h3>
+        <p class="description">
+          A plush handtufted rug with softly carved wave lines in warm sand tones, creating a calm and luxurious foundation for contemporary living spaces.
+        </p>
+  
+        <div class="features">
+          <h4>Key Features</h4>
+          <ul>
+            <li>100% premium wool for exceptional softness</li>
+            <li>Hand-tufted with sculpted wave carving</li>
+            <li>Warm neutral sand and cream palette</li>
+            <li>Perfect for minimalist and serene interiors</li>
+            <li>Dense, cushioned pile for underfoot comfort</li>
+          </ul>
+        </div>
+  
+        <div class="specifications">
+          <h4>Specifications</h4>
+          <div class="spec-grid">
+            <div class="spec-item">
+              <label>Dimensions</label>
+              <value>8' x 10'</value>
+            </div>
+            <div class="spec-item">
+              <label>Material</label>
+              <value>100% Wool</value>
+            </div>
+            <div class="spec-item">
+              <label>Pile Height</label>
+              <value>0.80 inches</value>
+            </div>
+            <div class="spec-item">
+              <label>Weave Type</label>
+              <value>Hand-tufted</value>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+            <!-- Product X - New (Handtufted) -->
+<div class="product-grid">
+    <div class="product-card">
+      <div class="product-image">
+        <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/generated-image%20(56).png?raw=true" alt="Calm Contours Rug">
+      </div>
+      <div class="product-info">
+        <div class="category">Handtufted</div>
+        <h3>Calm Contours</h3>
+        <p class="description">
+          A plush handtufted rug with gently carved contour lines in soft ivory-beige, bringing a tranquil, spa-like feel to sophisticated living spaces.
+        </p>
+  
+        <div class="features">
+          <h4>Key Features</h4>
+          <ul>
+            <li>100% premium wool pile</li>
+            <li>Hand-tufted with sculpted contour pattern</li>
+            <li>Warm neutral ivory and sand tones</li>
+            <li>Ideal for serene, minimalist interiors</li>
+            <li>Dense, cushioned pile for superior comfort</li>
+          </ul>
+        </div>
+  
+        <div class="specifications">
+          <h4>Specifications</h4>
+          <div class="spec-grid">
+            <div class="spec-item">
+              <label>Dimensions</label>
+              <value>8' x 10'</value>
+            </div>
+            <div class="spec-item">
+              <label>Material</label>
+              <value>100% Wool</value>
+            </div>
+            <div class="spec-item">
+              <label>Pile Height</label>
+              <value>0.80 inches</value>
+            </div>
+            <div class="spec-item">
+              <label>Weave Type</label>
+              <value>Hand-tufted</value>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Product X - New (Handtufted) -->
+<div class="product-grid">
+    <div class="product-card alternate">
+      <div class="product-image"style="height:auto; max-height:none; overflow:visible;">
+        <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/ChatGPT%20Image%20Nov%2030,%202025,%2012_50_24%20AM.png?raw=true" alt="Desert Brush Rug"style="width:100%; height:auto; object-fit:contain; display:block; margin:0 auto;">
+      </div>
+      <div class="product-info">
+        <div class="category">Handtufted</div>
+        <h3>Desert Brush</h3>
+        <p class="description">
+          A softly distressed handtufted rug in layered sand, taupe and charcoal tones, bringing quiet sophistication to modern neutral interiors.
+        </p>
+  
+        <div class="features">
+          <h4>Key Features</h4>
+          <ul>
+            <li>Wool & Viscose blend for sheen and softness</li>
+            <li>Hand-tufted abstract painterly pattern</li>
+            <li>Warm desert-inspired neutral palette</li>
+            <li>Ideal for living rooms and lounges</li>
+            <li>Dense, comfortable pile underfoot</li>
+          </ul>
+        </div>
+  
+        <div class="specifications">
+          <h4>Specifications</h4>
+          <div class="spec-grid">
+            <div class="spec-item">
+              <label>Dimensions</label>
+              <value>8' x 10'</value>
+            </div>
+            <div class="spec-item">
+              <label>Material</label>
+              <value>Wool & Viscose Blend</value>
+            </div>
+            <div class="spec-item">
+              <label>Pile Height</label>
+              <value>0.75 inches</value>
+            </div>
+            <div class="spec-item">
+              <label>Weave Type</label>
+              <value>Hand-tufted</value>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+   
+
+        </section>
+
+        <!-- Section 2: Hand-Knotted Rugs -->
+        <section class="page-break">
+            <section class="section-divider">
+                <p>Heritage Craftsmanship</p>
+                <h2>Hand-Knotted Rugs</h2>
+                <p>Timeless Artistry from Master Weavers</p>
+            </section>
+        </section>
+
+        <section class="products-section">
+            <h2>Hand-Knotted Collection</h2>
+            
+            <!-- Product 3 -->
+            <!-- Product X - New Hand-Knotted -->
+<div class="product-grid">
+    <div class="product-card">
+      <div class="product-image"style="height:auto; max-height:none; overflow:visible;">
+        <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/ChatGPT%20Image%20Nov%2029,%202025,%2001_22_32%20PM.png?raw=true" alt="Coastal Tranquility Rug"style="width:100%; height:auto; object-fit:contain; display:block; margin:0 auto;">
+      </div>
+      <div class="product-info">
+        <div class="category">Hand-Knotted</div>
+        <h3>Coastal Tranquility</h3>
+        <p class="description">
+          A serene hand-knotted rug in soft shoreline tones of sand, stone and misty blue, creating a calm and refined foundation for elegant living spaces.
+        </p>
+  
+        <div class="features">
+          <h4>Key Features</h4>
+          <ul>
+            <li>Fine wool pile with subtle texture</li>
+            <li>Hand-knotted grid-inspired design</li>
+            <li>Soft neutrals with coastal blue accents</li>
+            <li>Designed for formal living and lounge areas</li>
+            <li>Durable heirloom-quality construction</li>
+          </ul>
+        </div>
+  
+        <div class="specifications">
+          <h4>Specifications</h4>
+          <div class="spec-grid">
+            <div class="spec-item">
+              <label>Dimensions</label>
+              <value>8' x 10'</value>
+            </div>
+            <div class="spec-item">
+              <label>Material</label>
+              <value>Wool & Viscose</value>
+            </div>
+            <div class="spec-item">
+              <label>Knot Density</label>
+              <value>220+ KPSI</value>
+            </div>
+            <div class="spec-item">
+              <label>Weave Type</label>
+              <value>Hand-Knotted</value>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Product X - New Hand-Knotted -->
+<div class="product-grid">
+    <div class="product-card alternate">
+      <div class="product-image"style="height:auto; max-height:none; overflow:visible;">
+        <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/ChatGPT%20Image%20Nov%2030,%202025,%2012_33_10%20AM.png?raw=true" alt="Abstract Horizon Rug"style="width:100%; height:auto; object-fit:contain; display:block; margin:0 auto;">
+      </div>
+      <div class="product-info">
+        <div class="category">Hand-Knotted</div>
+        <h3>Abstract Horizon</h3>
+        <p class="description">
+          A contemporary hand-knotted rug with painterly layers of misty blue, sand and stone, evoking abstract horizons in a refined modern living space.
+        </p>
+  
+        <div class="features">
+          <h4>Key Features</h4>
+          <ul>
+            <li>Fine wool pile with subtle abrash</li>
+            <li>Hand-knotted abstract painterly design</li>
+            <li>Soft neutrals with washed blue accents</li>
+            <li>Perfect for modern living and lounge areas</li>
+            <li>Heirloom-quality craftsmanship and durability</li>
+          </ul>
+        </div>
+  
+        <div class="specifications">
+          <h4>Specifications</h4>
+          <div class="spec-grid">
+            <div class="spec-item">
+              <label>Dimensions</label>
+              <value>8' x 10'</value>
+            </div>
+            <div class="spec-item">
+              <label>Material</label>
+              <value>Wool & Viscose</value>
+            </div>
+            <div class="spec-item">
+              <label>Knot Density</label>
+              <value>200+ KPSI</value>
+            </div>
+            <div class="spec-item">
+              <label>Weave Type</label>
+              <value>Hand-Knotted</value>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Product X - New (Hand-Knotted) -->
+<div class="product-grid">
+    <div class="product-card alternate">
+      <div class="product-image"style="height:auto; max-height:none; overflow:visible;">
+        <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/ChatGPT%20Image%20Nov%2030,%202025,%2012_56_19%20AM.png?raw=true" alt="Heritage Medallion Rug"style="width:100%; height:auto; object-fit:contain; display:block; margin:0 auto;">
+      </div>
+      <div class="product-info">
+        <div class="category">Hand-Knotted</div>
+        <h3>Heritage Medallion</h3>
+        <p class="description">
+          A richly detailed hand-knotted rug featuring a classic central medallion and ornate border in warm terracotta, ivory and inky navy, perfect for traditional interiors.
+        </p>
+  
+        <div class="features">
+          <h4>Key Features</h4>
+          <ul>
+            <li>Fine wool pile with traditional handle</li>
+            <li>Hand-knotted medallion and floral motifs</li>
+            <li>Warm palette of rust, cream and deep blue</li>
+            <li>Ideal for formal living and dining rooms</li>
+            <li>Heirloom-quality craftsmanship and durability</li>
+          </ul>
+        </div>
+  
+        <div class="specifications">
+          <h4>Specifications</h4>
+          <div class="spec-grid">
+            <div class="spec-item">
+              <label>Dimensions</label>
+              <value>9' x 12'</value>
+            </div>
+            <div class="spec-item">
+              <label>Material</label>
+              <value>100% Wool</value>
+            </div>
+            <div class="spec-item">
+              <label>Knot Density</label>
+              <value>220+ KPSI</value>
+            </div>
+            <div class="spec-item">
+              <label>Weave Type</label>
+              <value>Hand-Knotted</value>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+<!-- Product X - New (Hand-Knotted) -->
+<div class="product-grid">
+    <div class="product-card">
+      <div class="product-image"style="height:auto; max-height:none; overflow:visible;">
+        <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/ChatGPT%20Image%20Nov%2030,%202025,%2012_59_53%20AM.png?raw=true" alt="Timeless Garden Rug"style="width:100%; height:auto; object-fit:contain; display:block; margin:0 auto;">
+      </div>
+      <div class="product-info">
+        <div class="category">Hand-Knotted</div>
+        <h3>Timeless Garden</h3>
+        <p class="description">
+          A classic hand-knotted rug with an elegant all-over floral pattern in warm gold, terracotta and sage, creating a welcoming foundation for traditional living rooms.
+        </p>
+  
+        <div class="features">
+          <h4>Key Features</h4>
+          <ul>
+            <li>Fine wool pile with soft vintage character</li>
+            <li>Hand-knotted floral and vine motifs</li>
+            <li>Warm palette that complements neutral upholstery</li>
+            <li>Perfect for formal seating and family rooms</li>
+            <li>Durable construction for long-term use</li>
+          </ul>
+        </div>
+  
+        <div class="specifications">
+          <h4>Specifications</h4>
+          <div class="spec-grid">
+            <div class="spec-item">
+              <label>Dimensions</label>
+              <value>9' x 12'</value>
+            </div>
+            <div class="spec-item">
+              <label>Material</label>
+              <value>100% Wool</value>
+            </div>
+            <div class="spec-item">
+              <label>Knot Density</label>
+              <value>200+ KPSI</value>
+            </div>
+            <div class="spec-item">
+              <label>Weave Type</label>
+              <value>Hand-Knotted</value>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Product X - New (Hand-Knotted) -->
+<div class="product-grid">
+    <div class="product-card alternate">
+      <div class="product-image" style="height:auto; max-height:none; overflow:visible;">
+        <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/0001050043-copy.PNG?raw=true" alt="Palace Vine Rug" style="width:100%; height:auto; object-fit:contain; display:block; margin:0 auto;">
+      </div>
+      <div class="product-info">
+        <div class="category">Hand-Knotted</div>
+        <h3>Palace Vine</h3>
+        <p class="description">
+          A luxurious hand-knotted rug with an intricate central medallion and scrolling vine field, framed by layered borders in deep olive, soft gold and terracotta.
+        </p>
+  
+        <div class="features">
+          <h4>Key Features</h4>
+          <ul>
+            <li>Fine wool pile with traditional sheen</li>
+            <li>Hand-knotted medallion and floral tracery</li>
+            <li>Rich palette of rust, olive, ivory and charcoal</li>
+            <li>Perfect for formal living and dining spaces</li>
+            <li>Heirloom-quality craftsmanship for longevity</li>
+          </ul>
+        </div>
+  
+        <div class="specifications">
+          <h4>Specifications</h4>
+          <div class="spec-grid">
+            <div class="spec-item">
+              <label>Dimensions</label>
+              <value>9' x 12'</value>
+            </div>
+            <div class="spec-item">
+              <label>Material</label>
+              <value>100% Wool</value>
+            </div>
+            <div class="spec-item">
+              <label>Knot Density</label>
+              <value>200+ KPSI</value>
+            </div>
+            <div class="spec-item">
+              <label>Weave Type</label>
+              <value>Hand-Knotted</value>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Product X - New (Hand-Knotted) -->
+<div class="product-grid">
+    <div class="product-card">
+      <div class="product-image" style="height:auto; max-height:none; overflow:visible;">
+        <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/ChatGPT%20Image%20Nov%2030,%202025,%2001_42_21%20AM.png?raw=true" alt="Saffron Medallion Rug"style="width:100%; height:auto; object-fit:contain; display:block; margin:0 auto;">
+      </div>
+      <div class="product-info">
+        <div class="category">Hand-Knotted</div>
+        <h3>Saffron Medallion</h3>
+        <p class="description">
+          A warm hand-knotted rug with a bold central medallion and floral border in deep navy and antique gold, set against a rich saffron ground.
+        </p>
+  
+        <div class="features">
+          <h4>Key Features</h4>
+          <ul>
+            <li>Fine wool pile with classic sheen</li>
+            <li>Hand-knotted medallion and floral motifs</li>
+            <li>Contrasting navy border on saffron field</li>
+            <li>Perfect for traditional living spaces</li>
+            <li>Durable construction for long-term use</li>
+          </ul>
+        </div>
+  
+        <div class="specifications">
+          <h4>Specifications</h4>
+          <div class="spec-grid">
+            <div class="spec-item">
+              <label>Dimensions</label>
+              <value>8' x 10'</value>
+            </div>
+            <div class="spec-item">
+              <label>Material</label>
+              <value>100% Wool</value>
+            </div>
+            <div class="spec-item">
+              <label>Knot Density</label>
+              <value>200+ KPSI</value>
+            </div>
+            <div class="spec-item">
+              <label>Weave Type</label>
+              <value>Hand-Knotted</value>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Product X - New (Hand-Knotted) -->
+<div class="product-grid">
+    <div class="product-card alternate">
+      <div class="product-image"style="height:auto; max-height:none; overflow:visible;">
+        <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/ChatGPT%20Image%20Nov%2030,%202025,%2001_51_25%20AM.png?raw=true" alt="Emerald Pathways Rug"style="width:100%; height:auto; object-fit:contain; display:block; margin:0 auto;">
+      </div>
+      <div class="product-info">
+        <div class="category">Hand-Knotted</div>
+        <h3>Emerald Pathways</h3>
+        <p class="description">
+          A contemporary hand-knotted rug in rich emerald green, accented with a subtle labyrinth pattern that adds quiet movement to minimalist living spaces.
+        </p>
+  
+        <div class="features">
+          <h4>Key Features</h4>
+          <ul>
+            <li>Fine wool pile with smooth, refined texture</li>
+            <li>Hand-knotted geometric pathway pattern</li>
+            <li>Deep emerald field with soft beige lines</li>
+            <li>Perfect for modern and transitional interiors</li>
+            <li>Durable construction for everyday use</li>
+          </ul>
+        </div>
+  
+        <div class="specifications">
+          <h4>Specifications</h4>
+          <div class="spec-grid">
+            <div class="spec-item">
+              <label>Dimensions</label>
+              <value>8' x 10'</value>
+            </div>
+            <div class="spec-item">
+              <label>Material</label>
+              <value>100% Wool</value>
+            </div>
+            <div class="spec-item">
+              <label>Knot Density</label>
+              <value>170+ KPSI</value>
+            </div>
+            <div class="spec-item">
+              <label>Weave Type</label>
+              <value>Hand-Knotted</value>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Product X - New (Hand-Knotted) -->
+<div class="product-grid">
+    <div class="product-card">
+      <div class="product-image"style="height:auto; max-height:none; overflow:visible;">
+        <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/ChatGPT%20Image%20Nov%2030,%202025,%2002_01_15%20AM.png?raw=true" alt="Sandstone Mosaic Rug"style="width:100%; height:auto; object-fit:contain; display:block; margin:0 auto;">
+      </div>
+      <div class="product-info">
+        <div class="category">Hand-Knotted</div>
+        <h3>Sandstone Mosaic</h3>
+        <p class="description">
+          A hand-knotted rug in soft sandstone tones with a subtle oval mosaic pattern, offering a calm, tailored foundation for contemporary living spaces.
+        </p>
+  
+        <div class="features">
+          <h4>Key Features</h4>
+          <ul>
+            <li>Fine wool pile with smooth, even texture</li>
+            <li>Hand-knotted all-over geometric motif</li>
+            <li>Warm neutral palette that suits minimalist décor</li>
+            <li>Ideal for living rooms, bedrooms and lounges</li>
+            <li>Durable construction for everyday use</li>
+          </ul>
+        </div>
+  
+        <div class="specifications">
+          <h4>Specifications</h4>
+          <div class="spec-grid">
+            <div class="spec-item">
+              <label>Dimensions</label>
+              <value>8' x 10'</value>
+            </div>
+            <div class="spec-item">
+              <label>Material</label>
+              <value>Wool & Viscose</value>
+            </div>
+            <div class="spec-item">
+              <label>Knot Density</label>
+              <value>160+ KPSI</value>
+            </div>
+            <div class="spec-item">
+              <label>Weave Type</label>
+              <value>Hand-Knotted</value>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+           <!-- Product X - New (Hand-Knotted) -->
+<div class="product-grid">
+  <div class="product-card alternate">
+    <div class="product-image"style="height:auto; max-height:none; overflow:visible;">
+      <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/ChatGPT%20Image%20Nov%2030,%202025,%2012_51_17%20PM.png?raw=true" alt="Charcoal Orbit Rug"style="width:100%; height:auto; object-fit:contain; display:block; margin:0 auto;">
+    </div>
+    <div class="product-info">
+      <div class="category">Hand-Knotted</div>
+      <h3>Charcoal Orbit</h3>
+      <p class="description">
+        A sophisticated hand-knotted rug in deep charcoal, animated by interlacing orbit lines that bring subtle movement to modern neutral interiors.
+      </p>
+
+      <div class="features">
+        <h4>Key Features</h4>
+        <ul>
+          <li>Fine wool pile with velvety texture</li>
+          <li>Hand-knotted looping line motif</li>
+          <li>Charcoal field with soft grey pattern</li>
+          <li>Perfect for contemporary living rooms</li>
+          <li>Durable construction for everyday use</li>
+        </ul>
+      </div>
+
+      <div class="specifications">
+        <h4>Specifications</h4>
+        <div class="spec-grid">
+          <div class="spec-item">
+            <label>Dimensions</label>
+            <value>8' x 10'</value>
+          </div>
+          <div class="spec-item">
+            <label>Material</label>
+            <value>100% Wool</value>
+          </div>
+          <div class="spec-item">
+            <label>Knot Density</label>
+            <value>170+ KPSI</value>
+          </div>
+          <div class="spec-item">
+            <label>Weave Type</label>
+            <value>Hand-Knotted</value>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Product X - New (Hand-Knotted) -->
+<div class="product-grid">
+  <div class="product-card">
+    <div class="product-image"style="height:auto; max-height:none; overflow:visible;">
+      <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/ChatGPT%20Image%20Nov%2030,%202025,%2001_14_16%20PM.png?raw=true" alt="Cloud Meadow Rug"style="width:100%; height:auto; object-fit:contain; display:block; margin:0 auto;">
+    </div>
+    <div class="product-info">
+      <div class="category">Hand-Knotted</div>
+      <h3>Cloud Meadow</h3>
+      <p class="description">
+        A soft hand-knotted rug in heathered ivory tones, offering a cloud-like underfoot feel that completes serene, neutral living rooms.
+      </p>
+
+      <div class="features">
+        <h4>Key Features</h4>
+        <ul>
+          <li>Plush wool pile with rich texture</li>
+          <li>Hand-knotted for subtle tonal variation</li>
+          <li>Warm ivory and sand palette</li>
+          <li>Perfect for contemporary and Scandinavian interiors</li>
+          <li>Durable yet luxuriously soft</li>
+        </ul>
+      </div>
+
+      <div class="specifications">
+        <h4>Specifications</h4>
+        <div class="spec-grid">
+          <div class="spec-item">
+            <label>Dimensions</label>
+            <value>8' x 10'</value>
+          </div>
+          <div class="spec-item">
+            <label>Material</label>
+            <value>100% Wool</value>
+          </div>
+          <div class="spec-item">
+            <label>Knot Density</label>
+            <value>150+ KPSI</value>
+          </div>
+          <div class="spec-item">
+            <label>Weave Type</label>
+            <value>Hand-Knotted</value>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+        </section>
+
+        <!-- Section 3: Hand-Loom Rugs -->
+        <section class="page-break">
+            <section class="section-divider">
+                <p>Artisan Excellence</p>
+                <h2>Hand-Loom Rugs</h2>
+                <p>Contemporary Craftsmanship Meets Modern Design</p>
+            </section>
+        </section>
+
+        <section class="products-section">
+            <h2>Hand-Loom Collection</h2>
+            
+            <!-- Product 5 -->
+            <!-- Product X - New (Hand-Loom) -->
+<div class="product-grid">
+  <div class="product-card">
+    <div class="product-image"style="height:auto; max-height:none; overflow:visible;">
+      <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/ChatGPT%20Image%20Nov%2030,%202025,%2001_21_20%20PM.png?raw=true" alt="Azure Canvas Rug"style="width:100%; height:auto; object-fit:contain; display:block; margin:0 auto;">
+    </div>
+    <div class="product-info">
+      <div class="category">Hand Loom</div>
+      <h3>Azure Canvas</h3>
+      <p class="description">
+        A contemporary hand-loom rug in layered denim blue tones, grounding creative interiors with a calm, textural base that complements bold artwork.
+      </p>
+
+      <div class="features">
+        <h4>Key Features</h4>
+        <ul>
+          <li>Hand-loomed flatweave construction</li>
+          <li>Subtle horizontal strié texture</li>
+          <li>Rich denim and sky-blue palette</li>
+          <li>Lightweight yet durable for everyday use</li>
+          <li>Ideal for living rooms, studios and home offices</li>
+        </ul>
+      </div>
+
+      <div class="specifications">
+        <h4>Specifications</h4>
+        <div class="spec-grid">
+          <div class="spec-item">
+            <label>Dimensions</label>
+            <value>6' x 9'</value>
+          </div>
+          <div class="spec-item">
+            <label>Material</label>
+            <value>Wool & Cotton Blend</value>
+          </div>
+          <div class="spec-item">
+            <label>Pile Height</label>
+            <value>0.30 inches</value>
+          </div>
+          <div class="spec-item">
+            <label>Weave Type</label>
+            <value>Hand-Loom</value>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Product X - New (Hand-Loom) -->
+<div class="product-grid">
+  <div class="product-card alternate">
+    <div class="product-image"style="height:auto; max-height:none; overflow:visible;">
+      <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/ChatGPT%20Image%20Nov%2030,%202025,%2001_35_32%20PM.png?raw=true" alt="Mist Grid Rug"style="width:100%; height:auto; object-fit:contain; display:block; margin:0 auto;">
+    </div>
+    <div class="product-info">
+      <div class="category">Hand Loom</div>
+      <h3>Mist Grid</h3>
+      <p class="description">
+        A modern hand-loom rug featuring a soft mist-grey ground overlaid with a delicate blue grid, bringing quiet structure to contemporary living rooms.
+      </p>
+
+      <div class="features">
+        <h4>Key Features</h4>
+        <ul>
+          <li>Hand-loomed loop-pile texture</li>
+          <li>Subtle two-tone grid pattern</li>
+          <li>Cool grey and sky-blue palette</li>
+          <li>Ideal for modern and Scandinavian interiors</li>
+          <li>Durable, low-to-medium pile for easy maintenance</li>
+        </ul>
+      </div>
+
+      <div class="specifications">
+        <h4>Specifications</h4>
+        <div class="spec-grid">
+          <div class="spec-item">
+            <label>Dimensions</label>
+            <value>8' x 10'</value>
+          </div>
+          <div class="spec-item">
+            <label>Material</label>
+            <value>Wool & Viscose Blend</value>
+          </div>
+          <div class="spec-item">
+            <label>Pile Height</label>
+            <value>0.40 inches</value>
+          </div>
+          <div class="spec-item">
+            <label>Weave Type</label>
+            <value>Hand-Loom</value>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Product X - New (Hand-Loom) -->
+<div class="product-grid">
+  <div class="product-card">
+    <div class="product-image"style="height:auto; max-height:none; overflow:visible;">
+      <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/ChatGPT%20Image%20Nov%2030,%202025,%2001_47_16%20PM.png?raw=true" alt="Olive Striae Rug"style="width:100%; height:auto; object-fit:contain; display:block; margin:0 auto;">
+    </div>
+    <div class="product-info">
+      <div class="category">Hand Loom</div>
+      <h3>Olive Striae</h3>
+      <p class="description">
+        A refined hand-loom rug in earthy olive tones with subtle striated texture, ideal for adding understated depth to contemporary interiors.
+      </p>
+
+      <div class="features">
+        <h4>Key Features</h4>
+        <ul>
+          <li>Hand-loomed cut-and-loop construction</li>
+          <li>All-over tonal striae pattern</li>
+          <li>Warm olive and charcoal undertones</li>
+          <li>Versatile solid-style look with texture interest</li>
+          <li>Low-to-medium pile for easy maintenance</li>
+        </ul>
+      </div>
+
+      <div class="specifications">
+        <h4>Specifications</h4>
+        <div class="spec-grid">
+          <div class="spec-item">
+            <label>Dimensions</label>
+            <value>8' x 10'</value>
+          </div>
+          <div class="spec-item">
+            <label>Material</label>
+            <value>Wool & Viscose Blend</value>
+          </div>
+          <div class="spec-item">
+            <label>Pile Height</label>
+            <value>0.35 inches</value>
+          </div>
+          <div class="spec-item">
+            <label>Weave Type</label>
+            <value>Hand-Loom</value>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Product X - New (Hand-Loom) -->
+<div class="product-grid">
+  <div class="product-card alternate">
+    <div class="product-image"style="height:auto; max-height:none; overflow:visible;">
+      <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/ChatGPT%20Image%20Nov%2030,%202025,%2001_54_56%20PM.png?raw=true" alt="Skyline Check Rug"style="width:100%; height:auto; object-fit:contain; display:block; margin:0 auto;">
+    </div>
+    <div class="product-info">
+      <div class="category">Hand Loom</div>
+      <h3>Skyline Check</h3>
+      <p class="description">
+        A fresh hand-loom rug with a fine woven check in soft sky blue and ivory, offering a crisp yet understated foundation for modern spaces.
+      </p>
+
+      <div class="features">
+        <h4>Key Features</h4>
+        <ul>
+          <li>Hand-loomed flatweave texture</li>
+          <li>All-over mini check pattern</li>
+          <li>Cool sky-blue and ivory palette</li>
+          <li>Lightweight and reversible-style look</li>
+          <li>Ideal for living, dining and casual areas</li>
+        </ul>
+      </div>
+
+      <div class="specifications">
+        <h4>Specifications</h4>
+        <div class="spec-grid">
+          <div class="spec-item">
+            <label>Dimensions</label>
+            <value>6' x 9'</value>
+          </div>
+          <div class="spec-item">
+            <label>Material</label>
+            <value>Wool & Cotton Blend</value>
+          </div>
+          <div class="spec-item">
+            <label>Pile Height</label>
+            <value>0.25 inches</value>
+          </div>
+          <div class="spec-item">
+            <label>Weave Type</label>
+            <value>Hand-Loom</value>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Product X - New (Hand-Loom) -->
+<div class="product-grid">
+  <div class="product-card">
+    <div class="product-image"style="height:auto; max-height:none; overflow:visible;">
+      <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/ChatGPT%20Image%20Nov%2030,%202025,%2001_58_43%20PM.png?raw=true" alt="Fog Brushed Rug"style="width:100%; height:auto; object-fit:contain; display:block; margin:0 auto;">
+    </div>
+    <div class="product-info">
+      <div class="category">Hand Loom</div>
+      <h3>Fog Brushed</h3>
+      <p class="description">
+        A hand-loom rug in mist grey and driftwood tones, featuring a subtle brushed texture pattern that brings calm sophistication to modern spaces.
+      </p>
+
+      <div class="features">
+        <h4>Key Features</h4>
+        <ul>
+          <li>Hand-loomed cut-and-loop construction</li>
+          <li>Soft neutral palette with textural variation</li>
+          <li>Low to medium pile for contemporary style</li>
+          <li>Versatile—ideal for living, bedroom or lounge</li>
+          <li>Durable, easy-to-maintain wool-blend</li>
+        </ul>
+      </div>
+
+      <div class="specifications">
+        <h4>Specifications</h4>
+        <div class="spec-grid">
+          <div class="spec-item">
+            <label>Dimensions</label>
+            <value>8' x 10'</value>
+          </div>
+          <div class="spec-item">
+            <label>Material</label>
+            <value>Wool & Viscose Blend</value>
+          </div>
+          <div class="spec-item">
+            <label>Pile Height</label>
+            <value>0.35 inches</value>
+          </div>
+          <div class="spec-item">
+            <label>Weave Type</label>
+            <value>Hand-Loom</value>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Product X - New (Hand-Loom) -->
+<div class="product-grid">
+  <div class="product-card alternate">
+    <div class="product-image">
+      <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/WhatsApp%20Image%202021-09-02%20at%203.06.55%20PM%20(8).JPG?raw=true" alt="Dune Ikat Rug (Angled View)">
+    </div>
+    <div class="product-info">
+      <div class="category">Hand Loom</div>
+      <h3>Dune Ikat (Angle)</h3>
+      <p class="description">
+        An angled lifestyle view of the Dune Ikat hand-loom rug, showcasing its soft sand and stone ikat pattern and casual, relaxed drape.
+      </p>
+
+      <div class="features">
+        <h4>Key Features</h4>
+        <ul>
+          <li>Hand-loomed wool-blend construction</li>
+          <li>Ikat-inspired banded design</li>
+          <li>Warm beige and cool grey tones</li>
+          <li>Works as a secondary image for detailed viewing</li>
+          <li>Ideal for modern and transitional interiors</li>
+        </ul>
+      </div>
+
+      <div class="specifications">
+        <h4>Specifications</h4>
+        <div class="spec-grid">
+          <div class="spec-item">
+            <label>Dimensions</label>
+            <value>8' x 10'</value>
+          </div>
+          <div class="spec-item">
+            <label>Material</label>
+            <value>Wool & Viscose Blend</value>
+          </div>
+          <div class="spec-item">
+            <label>Pile Height</label>
+            <value>0.35 inches</value>
+          </div>
+          <div class="spec-item">
+            <label>Weave Type</label>
+            <value>Hand-Loom</value>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Product X - New (Hand-Loom) -->
+<div class="product-grid">
+  <div class="product-card">
+    <div class="product-image">
+      <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/ChatGPT%20Image%20Nov%2030,%202025,%2003_48_55%20PM.png?raw=true" alt="Silver Lattice Rug">
+    </div>
+    <div class="product-info">
+      <div class="category">Hand Loom</div>
+      <h3>Silver Lattice</h3>
+      <p class="description">
+        A sleek hand-loom rug in soft silver grey, accented with a raised lattice of octagons and diamonds that adds subtle dimension to modern interiors.
+      </p>
+
+      <div class="features">
+        <h4>Key Features</h4>
+        <ul>
+          <li>Hand-loomed with cut-and-loop construction</li>
+          <li>Geometric lattice pattern in tonal relief</li>
+          <li>Luxurious sheen and smooth texture</li>
+          <li>Perfect for sophisticated living and bedroom spaces</li>
+          <li>Low-to-medium pile for easy placement and care</li>
+        </ul>
+      </div>
+
+      <div class="specifications">
+        <h4>Specifications</h4>
+        <div class="spec-grid">
+          <div class="spec-item">
+            <label>Dimensions</label>
+            <value>8' x 10'</value>
+          </div>
+          <div class="spec-item">
+            <label>Material</label>
+            <value>Viscose & Wool Blend</value>
+          </div>
+          <div class="spec-item">
+            <label>Pile Height</label>
+            <value>0.40 inches</value>
+          </div>
+          <div class="spec-item">
+            <label>Weave Type</label>
+            <value>Hand-Loom</value>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+<!-- Product X - New (Hand-Loom) -->
+<div class="product-grid">
+  <div class="product-card alternate">
+    <div class="product-image">
+      <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/HD-238-1.jpg?raw=true" alt="Indigo Lines Rug">
+    </div>
+    <div class="product-info">
+      <div class="category">Hand Loom</div>
+      <h3>Indigo Lines</h3>
+      <p class="description">
+        A hand-loom rug with finely textured horizontal indigo lines, offering a clean, tailored look that grounds modern coastal and urban interiors.
+      </p>
+
+      <div class="features">
+        <h4>Key Features</h4>
+        <ul>
+          <li>Hand-loomed flatweave construction</li>
+          <li>Subtle horizontal stripe texture</li>
+          <li>Rich indigo and soft blue tones</li>
+          <li>Low profile ideal for under dining tables</li>
+          <li>Durable wool-cotton blend for daily use</li>
+        </ul>
+      </div>
+
+      <div class="specifications">
+        <h4>Specifications</h4>
+        <div class="spec-grid">
+          <div class="spec-item">
+            <label>Dimensions</label>
+            <value>6' x 9'</value>
+          </div>
+          <div class="spec-item">
+            <label>Material</label>
+            <value>Wool & Cotton Blend</value>
+          </div>
+          <div class="spec-item">
+            <label>Pile Height</label>
+            <value>0.25 inches</value>
+          </div>
+          <div class="spec-item">
+            <label>Weave Type</label>
+            <value>Hand-Loom</value>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Product X - New (Hand-Loom) -->
+<div class="product-grid">
+  <div class="product-card">
+    <div class="product-image">
+      <img src="https://github.com/ksaif3418/Catalogue-Images/blob/main/ChatGPT%20Image%20Nov%2030,%202025,%2003_51_52%20PM.png?raw=true" alt="Ivory Weave Rug">
+    </div>
+    <div class="product-info">
+      <div class="category">Hand Loom</div>
+      <h3>Ivory Weave</h3>
+      <p class="description">
+        A light hand-loom rug featuring a tiled weave motif in layered ivory tones, creating a soft, architectural foundation for bright interiors.
+      </p>
+
+      <div class="features">
+        <h4>Key Features</h4>
+        <ul>
+          <li>Hand-loomed cut-and-loop texture</li>
+          <li>Geometric woven-tile pattern</li>
+          <li>Warm ivory monochrome palette</li>
+          <li>Ideal for contemporary and minimalist spaces</li>
+          <li>Low-to-medium pile for easy maintenance</li>
+        </ul>
+      </div>
+
+      <div class="specifications">
+        <h4>Specifications</h4>
+        <div class="spec-grid">
+          <div class="spec-item">
+            <label>Dimensions</label>
+            <value>8' x 10'</value>
+          </div>
+          <div class="spec-item">
+            <label>Material</label>
+            <value>Wool & Viscose Blend</value>
+          </div>
+          <div class="spec-item">
+            <label>Pile Height</label>
+            <value>0.35 inches</value>
+          </div>
+          <div class="spec-item">
+            <label>Weave Type</label>
+            <value>Hand-Loom</value>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+        </section>
+
+        <!-- Footer Section -->
+<section class="footer-section">
+  <h3>Timeless Luxury</h3>
+  <div class="footer-line"></div>
+  <p>
+    Every rug in our collection represents generations of artisanal expertise and dedication to the craft. Handtufted, hand-knotted, and hand-loom rugs are more than floor coverings—they are investments in beauty, craftsmanship, and timeless elegance.
+  </p>
+  <p style="margin-top: 30px; font-size: 12px; letter-spacing: 2px; text-transform: uppercase;">
+    Handcrafted with Pride • Designed for Generations
+  </p>
+
+  <!-- Contact Details -->
+  <div class="footer-contact" style="margin-top: 30px;">
+    <p><strong>Phone:</strong> +91-9008455899</p>
+    <p><strong>Email:</strong> encorerugs@gmail.com</p>
+    <p><strong>Address:</strong> Encore Rugs, Station Road, Bhadohi, UP, 221401</p>
+  </div>
+</section>
+
+    </div>
+
+    <script>
+        // Print to PDF functionality
+        function printToPDF() {
+            window.print();
+        }
+
+        // Add keyboard shortcut
+        document.addEventListener('keydown', function(e) {
+            if ((e.ctrlKey || e.metaKey) && e.key === 'p') {
+                e.preventDefault();
+                printToPDF();
+            }
+        });
+    </script>
+</body>
+</html>
